@@ -8,7 +8,8 @@ Sketches para Arduino Uno.
 | `02_serial_eco` | Recebe e devolve dados pela serial, sem `delay` |
 | `03_tempo_conversao_ad` | Mede o tempo de conversão do A/D (adaptado do slide da disciplina) |
 | `04_aquisicao_sinal` | Amostra A0 a 100 Hz e envia a tensão ao computador |
+| `05_mao_robotica_eog` | Aciona gestos da mão robótica conforme o sinal de EOG em A0 |
 
-Os sketches 02 a 04 usam a serial a 19200 bps.
+Os sketches 02 a 05 usam a serial a 19200 bps.
 
 **Atenção:** a entrada A0 aceita somente de 0 a 5 V.
